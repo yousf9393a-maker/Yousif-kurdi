@@ -1,0 +1,6 @@
+{
+  "name": "یوسف کوردی",
+  "description": "نووسینەوە و وەرگێڕانی ڤیدیۆی یوتیوب بە کوردی سۆرانی، عەرەبی و ئینگلیزی لە پارچەی ١٠ خولەکیدا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

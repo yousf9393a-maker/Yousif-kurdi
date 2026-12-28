@@ -1,11 +1,35 @@
-<div align="center">
+# یوسف کوردی (Yousif Kurdi)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+نووسینەوە و وەرگێڕانی ڤیدیۆی گشتی یوتیوب بە **کوردی سۆرانی (RTL)**، **عەرەبی (RTL)** و **ئینگلیزی (LTR)**.
 
-  <h1>Built with AI Studio</h2>
+- پرۆسەکردنی ڤیدیۆ تا **١ کاتژمێر** لە پارچەی **١٠ خولەکیدا** لەگەڵ نیشاندانی بەرەوپێشچوون
+- نووسین، دەستکاریکردن و وەرگێڕانی دەق لە هەرسێ زماندا
+- کۆپیکردن و داگرتنی فایل (`.txt` بە کۆدی UTF-8) و مێژووی ناوخۆیی
+- پشتگیری PWA بۆ دامەزراندن لەسەر شاشەی سەرەکی مۆبایلی ئەندرۆید
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## چۆنیەتی کارپێکردن (How to Run)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+npm install
+```
 
-</div>
+فایلی `.env.example` کۆپی بکە بۆ `.env` و کلیلی `GEMINI_API_KEY` تێیدا دابنێ:
+
+```bash
+cp .env.example .env
+```
+
+پاشان بەرنامەکە کار پێبکە:
+
+```bash
+npm run dev
+```
+
+یان بۆ بیڵدکردنی فەرمی (Production):
+
+```bash
+npm run build
+npm start
+```
+
+بەرنامەکە لەسەر `http://localhost:3000` دەکرێتەوە.
